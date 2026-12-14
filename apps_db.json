@@ -1,0 +1,1327 @@
+{
+ "version": "2026.12.14",
+ "esquema": 1,
+ "paquetes": {
+  "com.yft.chlidmode": {
+   "nombre": "Modo niños",
+   "desc": "Modo infantil de Doogee: limita el celular a algunas apps para que lo use un chico. Si nadie lo usa, se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Doogee"
+  },
+  "com.yft.easylauncher": {
+   "nombre": "Modo simple",
+   "desc": "Pantalla de inicio simplificada con íconos grandes (pensada para personas mayores). No afecta al inicio normal.",
+   "riesgo": "seguro",
+   "fab": "Doogee"
+  },
+  "com.yft.gamemode": {
+   "nombre": "Modo juego de Doogee",
+   "desc": "Modo juego del fabricante (bloquea notificaciones y gestos mientras jugás). Quitalo solo si no lo usás.",
+   "riesgo": "opcional",
+   "fab": "Doogee"
+  },
+  "com.yft.stepcount": {
+   "nombre": "Podómetro",
+   "desc": "Cuenta pasos todo el día usando el sensor de movimiento. Si no lo usás, se puede quitar.",
+   "riesgo": "opcional",
+   "fab": "Doogee"
+  },
+  "com.yft.smarttouch": {
+   "nombre": "Smart Touch",
+   "desc": "Botón flotante y atajos por gestos de Doogee. Se puede quitar si no usás el botón flotante.",
+   "riesgo": "opcional",
+   "fab": "Doogee"
+  },
+  "com.yft.miniscreen": {
+   "nombre": "Pantalla trasera",
+   "desc": "Controla la pantalla secundaria trasera en los modelos que la tienen. Si tu celular tiene pantalla trasera, no la quites.",
+   "riesgo": "cuidado",
+   "fab": "Doogee"
+  },
+  "com.yft.systemmanager": {
+   "nombre": "Administrador del sistema",
+   "desc": "Herramienta de Doogee para batería, permisos y apps en segundo plano. Quitarla puede afectar el ahorro de batería.",
+   "riesgo": "cuidado",
+   "fab": "Doogee"
+  },
+  "com.yft.factorymode": {
+   "nombre": "Modo fábrica",
+   "desc": "Pruebas de hardware que usa el servicio técnico (pantalla, sensores, parlante). No consume recursos; conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Doogee"
+  },
+  "com.yft.sensorcalibration": {
+   "nombre": "Calibración de sensores",
+   "desc": "Calibra los sensores de proximidad y movimiento. Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Doogee"
+  },
+  "com.doogee.update": {
+   "nombre": "Actualizaciones del sistema",
+   "desc": "Busca e instala actualizaciones del fabricante. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Doogee"
+  },
+  "cn.sh.yftmba.yfttorch": {
+   "nombre": "Linterna",
+   "desc": "App de linterna del fabricante. Se puede quitar si usás la linterna del panel rápido y te funciona sin ella.",
+   "riesgo": "opcional",
+   "fab": "Doogee"
+  },
+  "com.mediatek.voicecommand": {
+   "nombre": "Comandos de voz MediaTek",
+   "desc": "Comandos por voz del procesador MediaTek. Casi nadie lo usa; se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.voiceunlock": {
+   "nombre": "Desbloqueo por voz",
+   "desc": "Desbloqueo del celular con la voz. Se puede quitar si no lo usás.",
+   "riesgo": "seguro",
+   "fab": "MediaTek"
+  },
+  "com.debug.loggerui": {
+   "nombre": "Registrador de depuración",
+   "desc": "Herramienta de fábrica que guarda registros internos para diagnóstico. No la necesita el usuario.",
+   "riesgo": "seguro",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.callrecorder": {
+   "nombre": "Grabador de llamadas",
+   "desc": "Graba llamadas telefónicas. Quitala solo si no grabás llamadas.",
+   "riesgo": "opcional",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.miravision.ui": {
+   "nombre": "MiraVision",
+   "desc": "Ajustes de color y contraste de la pantalla. Se puede quitar si no cambiás esos ajustes.",
+   "riesgo": "opcional",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.duraspeed": {
+   "nombre": "DuraSpeed",
+   "desc": "Acelerador de MediaTek que frena apps en segundo plano. Ayuda al rendimiento: conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.engineermode": {
+   "nombre": "Modo ingeniería",
+   "desc": "Menú técnico de MediaTek para pruebas de radio y hardware. No consume recursos; conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.ygps": {
+   "nombre": "Prueba de GPS",
+   "desc": "Herramienta de fábrica para probar el GPS. No consume recursos.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.lbs.em2.ui": {
+   "nombre": "Ajustes técnicos de ubicación",
+   "desc": "Menú técnico de ubicación de MediaTek. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.omacp": {
+   "nombre": "Configuración por SMS",
+   "desc": "Recibe configuraciones de internet que manda la compañía por mensaje. Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.camera": {
+   "nombre": "Cámara",
+   "desc": "Es la app de cámara del celular. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "MediaTek"
+  },
+  "com.mediatek.batterywarning": {
+   "nombre": "Aviso de batería",
+   "desc": "Muestra los avisos de batería baja o de temperatura. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "MediaTek"
+  },
+  "com.google.android.videos": {
+   "nombre": "Google TV",
+   "desc": "Alquiler y compra de películas y series de Google. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Google"
+  },
+  "com.google.android.apps.wellbeing": {
+   "nombre": "Bienestar digital",
+   "desc": "Mide cuánto usás cada app y tiene el modo descanso. Trabaja todo el tiempo en segundo plano; se puede quitar si no lo usás.",
+   "riesgo": "seguro",
+   "fab": "Google"
+  },
+  "com.google.android.printservice.recommendation": {
+   "nombre": "Recomendación de impresión",
+   "desc": "Sugiere complementos para imprimir. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Google"
+  },
+  "com.google.android.marvin.talkback": {
+   "nombre": "TalkBack",
+   "desc": "Lector de pantalla para personas ciegas o con baja visión. Se puede quitar si nadie lo necesita.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.youtube.music": {
+   "nombre": "YouTube Music",
+   "desc": "Música de YouTube. Se puede quitar si no la usás.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.youtube": {
+   "nombre": "YouTube",
+   "desc": "App de YouTube. Se puede quitar si no la usás (se sigue viendo desde el navegador).",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.tachyon": {
+   "nombre": "Google Meet",
+   "desc": "Videollamadas de Google (antes Duo). Se puede quitar si no la usás.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.keep": {
+   "nombre": "Google Keep",
+   "desc": "Notas de Google. Ojo: si tenés notas guardadas, siguen en tu cuenta.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.docs": {
+   "nombre": "Google Drive",
+   "desc": "Archivos en la nube de Google. Si lo quitás, tus archivos siguen en la nube.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.photos": {
+   "nombre": "Google Fotos",
+   "desc": "Galería y copia de seguridad de fotos. Si la quitás, se corta la copia automática de fotos.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.gm": {
+   "nombre": "Gmail",
+   "desc": "Correo de Google. Quitalo solo si usás otra app de correo.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.maps": {
+   "nombre": "Google Maps",
+   "desc": "Mapas y navegación. Quitalo solo si usás otra app (por ejemplo Waze).",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.calendar": {
+   "nombre": "Google Calendar",
+   "desc": "Calendario. Quitalo solo si usás otra app de calendario.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.projection.gearhead": {
+   "nombre": "Android Auto",
+   "desc": "Conecta el celular a la pantalla del auto. Ocupa memoria todo el tiempo; se puede quitar si no lo usás en el auto.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.googleassistant": {
+   "nombre": "Asistente de Google",
+   "desc": "Acceso al asistente (\"Ok Google\"). Se puede quitar si no lo usás.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.nbu.files": {
+   "nombre": "Files de Google",
+   "desc": "Administrador de archivos. Conviene tener al menos uno instalado.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.safetyhub": {
+   "nombre": "Seguridad personal",
+   "desc": "Información de emergencia y alertas de seguridad. Se puede quitar si no la usás.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.feedback": {
+   "nombre": "Comentarios de Google",
+   "desc": "Envía reportes de errores a Google. Se puede quitar.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.gms.supervision": {
+   "nombre": "Family Link",
+   "desc": "Control parental de Google. Se puede quitar si no se usa control parental.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.calculator": {
+   "nombre": "Calculadora",
+   "desc": "Calculadora de Google.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.apps.authenticator2": {
+   "nombre": "Google Authenticator",
+   "desc": "Códigos de verificación en dos pasos. ¡Cuidado! Si la quitás sin exportar los códigos, podés quedarte afuera de tus cuentas.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.apps.adm": {
+   "nombre": "Encontrar mi dispositivo",
+   "desc": "Permite ubicar, bloquear o borrar el celular si se pierde o te lo roban. Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.googlequicksearchbox": {
+   "nombre": "App de Google",
+   "desc": "Barra de búsqueda, Discover y asistente. Quitarla puede dejar sin funcionar la barra de búsqueda del inicio.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.apps.messaging": {
+   "nombre": "Mensajes",
+   "desc": "App de SMS. Si es tu app de mensajes predeterminada, no la quites.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.contacts": {
+   "nombre": "Contactos",
+   "desc": "App de contactos. Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.tts": {
+   "nombre": "Voz de Google",
+   "desc": "Lectura de texto en voz alta (navegación, accesibilidad, asistente). Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.inputmethod.latin": {
+   "nombre": "Gboard (teclado)",
+   "desc": "Teclado de Google. ¡No la quites si es tu único teclado: te quedás sin poder escribir!",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.dialer": {
+   "nombre": "Teléfono",
+   "desc": "App para hacer y recibir llamadas. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.android.chrome": {
+   "nombre": "Chrome",
+   "desc": "Navegador. Quitalo solo si tenés otro navegador instalado.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.as": {
+   "nombre": "Android System Intelligence",
+   "desc": "Funciones inteligentes del sistema (respuestas sugeridas, subtítulos automáticos). Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.as.oss": {
+   "nombre": "Private Compute Services",
+   "desc": "Componente de privacidad de las funciones inteligentes. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.gms.location.history": {
+   "nombre": "Historial de ubicaciones",
+   "desc": "Guarda tu historial de ubicaciones en Maps. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  },
+  "com.google.android.safetycore": {
+   "nombre": "SafetyCore",
+   "desc": "Componente de seguridad de Google que analiza contenido en el propio celular. Se puede quitar, pero algunas funciones de seguridad dejan de andar.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.contactkeys": {
+   "nombre": "Verificación de claves",
+   "desc": "Verificación de identidad de contactos en apps de mensajería. Se puede quitar.",
+   "riesgo": "opcional",
+   "fab": "Google"
+  },
+  "com.google.android.gms": {
+   "nombre": "Servicios de Google Play",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.gsf": {
+   "nombre": "Servicios de Google",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.android.vending": {
+   "nombre": "Play Store",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.webview": {
+   "nombre": "Android System WebView",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.permissioncontroller": {
+   "nombre": "Control de permisos",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.packageinstaller": {
+   "nombre": "Instalador de apps",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.documentsui": {
+   "nombre": "Selector de archivos",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.providers.media.module": {
+   "nombre": "Almacenamiento multimedia",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.photopicker": {
+   "nombre": "Selector de fotos",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.ext.services": {
+   "nombre": "Servicios del sistema",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.ext.shared": {
+   "nombre": "Bibliotecas compartidas",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.networkstack": {
+   "nombre": "Conexión de red",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.networkstack.tethering": {
+   "nombre": "Zona WiFi / anclaje",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.captiveportallogin": {
+   "nombre": "Inicio de sesión en redes WiFi",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.cellbroadcastreceiver": {
+   "nombre": "Alertas de emergencia",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.cellbroadcastservice": {
+   "nombre": "Alertas de emergencia (servicio)",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.ims": {
+   "nombre": "Llamadas por 4G (VoLTE)",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.configupdater": {
+   "nombre": "Actualizador de configuración",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.modulemetadata": {
+   "nombre": "Módulos del sistema",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.adservices.api": {
+   "nombre": "Servicios de privacidad de anuncios",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.mainline.adservices": {
+   "nombre": "Módulo de privacidad de anuncios",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.mainline.telemetry": {
+   "nombre": "Módulo del sistema",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.sdksandbox": {
+   "nombre": "Aislamiento de SDK",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.appsearch.apk": {
+   "nombre": "Búsqueda interna",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.ondevicepersonalization.services": {
+   "nombre": "Personalización en el dispositivo",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.federatedcompute": {
+   "nombre": "Aprendizaje en el dispositivo",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.setupwizard": {
+   "nombre": "Asistente de configuración inicial",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.apps.restore": {
+   "nombre": "Restauración de datos",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.onetimeinitializer": {
+   "nombre": "Inicialización del sistema",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.partnersetup": {
+   "nombre": "Configuración del fabricante",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.gmsintegration": {
+   "nombre": "Integración de Google",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.signature": {
+   "nombre": "Firma del sistema",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.tag": {
+   "nombre": "Etiquetas NFC",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.safetycenter.resources": {
+   "nombre": "Centro de seguridad",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.uwb.resources": {
+   "nombre": "Banda ultraancha",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.connectivity.resources": {
+   "nombre": "Recursos de conectividad",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.google.android.apps.setupwizard.searchselector": {
+   "nombre": "Selector de buscador",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  "com.android.egg": {
+   "nombre": "Easter egg de Android",
+   "desc": "El jueguito oculto de cada versión de Android. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.dreams.basic": {
+   "nombre": "Protector de pantalla",
+   "desc": "Protector de pantalla básico mientras carga. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.wallpaper.livepicker": {
+   "nombre": "Fondos animados",
+   "desc": "Selector de fondos de pantalla animados. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.traceur": {
+   "nombre": "Registro del sistema",
+   "desc": "Herramienta para desarrolladores que graba el funcionamiento interno. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.bookmarkprovider": {
+   "nombre": "Marcadores",
+   "desc": "Marcadores de navegadores antiguos. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.providers.partnerbookmarks": {
+   "nombre": "Marcadores del fabricante",
+   "desc": "Marcadores precargados. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.bluetoothmidiservice": {
+   "nombre": "MIDI por Bluetooth",
+   "desc": "Conexión de instrumentos musicales por Bluetooth. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.dynsystem": {
+   "nombre": "Actualizaciones dinámicas",
+   "desc": "Herramienta para desarrolladores que prueban otras versiones de Android. Se puede quitar.",
+   "riesgo": "seguro",
+   "fab": "Android"
+  },
+  "com.android.fmradio": {
+   "nombre": "Radio FM",
+   "desc": "Radio FM (necesita auriculares con cable). Se puede quitar si no la escuchás.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.soundrecorder": {
+   "nombre": "Grabadora de voz",
+   "desc": "Grabadora de audio. Se puede quitar si no la usás.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.musicfx": {
+   "nombre": "Ecualizador",
+   "desc": "Ecualizador de audio del sistema. Algunas apps de música lo usan.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.bips": {
+   "nombre": "Impresión WiFi",
+   "desc": "Servicio de impresión por WiFi. Se puede quitar si no imprimís desde el celular.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.qr_codescan": {
+   "nombre": "Lector de QR",
+   "desc": "Escáner de códigos QR. Se puede quitar si la cámara ya lee QR.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.htmlviewer": {
+   "nombre": "Visor HTML",
+   "desc": "Muestra páginas de texto del sistema (licencias). Se puede quitar.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.wallpaper": {
+   "nombre": "Fondos de pantalla",
+   "desc": "Selector de fondos de pantalla. Si lo quitás, quizás no puedas cambiar el fondo.",
+   "riesgo": "opcional",
+   "fab": "Android"
+  },
+  "com.android.deskclock": {
+   "nombre": "Reloj",
+   "desc": "Reloj, alarmas y temporizador. Quitalo solo si usás otra app de alarmas.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.stk": {
+   "nombre": "Herramientas de la SIM",
+   "desc": "Menú de servicios de la tarjeta SIM. Algunas compañías lo necesitan; conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.emergency": {
+   "nombre": "Información de emergencia",
+   "desc": "Datos médicos y contactos de emergencia en la pantalla de bloqueo. Conviene dejarla.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.companiondevicemanager": {
+   "nombre": "Dispositivos vinculados",
+   "desc": "Conexión con relojes inteligentes y pulseras. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.printspooler": {
+   "nombre": "Cola de impresión",
+   "desc": "Servicio base de impresión. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.calllogbackup": {
+   "nombre": "Copia del registro de llamadas",
+   "desc": "Parte del sistema de copias de seguridad. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.sharedstoragebackup": {
+   "nombre": "Copia del almacenamiento",
+   "desc": "Parte del sistema de copias de seguridad. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.backupconfirm": {
+   "nombre": "Confirmación de copias",
+   "desc": "Parte del sistema de copias de seguridad. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.wallpaperbackup": {
+   "nombre": "Copia del fondo",
+   "desc": "Parte del sistema de copias de seguridad. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.localtransport": {
+   "nombre": "Transporte de copias",
+   "desc": "Parte del sistema de copias de seguridad. Conviene dejarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  "com.android.settings": {
+   "nombre": "Ajustes",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.systemui": {
+   "nombre": "Interfaz del sistema",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.launcher3": {
+   "nombre": "Pantalla de inicio",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.phone": {
+   "nombre": "Servicios de teléfono",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.server.telecom": {
+   "nombre": "Llamadas",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.shell": {
+   "nombre": "Shell (necesario para ADB)",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.nfc": {
+   "nombre": "NFC",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.bluetooth": {
+   "nombre": "Bluetooth",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.se": {
+   "nombre": "Elemento seguro (pagos NFC)",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.mms.service": {
+   "nombre": "Servicio de MMS",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.location.fused": {
+   "nombre": "Ubicación",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.inputdevices": {
+   "nombre": "Dispositivos de entrada",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.keychain": {
+   "nombre": "Almacén de claves",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.certinstaller": {
+   "nombre": "Instalador de certificados",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.externalstorage": {
+   "nombre": "Almacenamiento",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.mtp": {
+   "nombre": "Conexión USB de archivos",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.carrierconfig": {
+   "nombre": "Configuración de la compañía",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.ons": {
+   "nombre": "Red de la compañía",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.simappdialog": {
+   "nombre": "Diálogo de la SIM",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.vpndialogs": {
+   "nombre": "Diálogos de VPN",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.proxyhandler": {
+   "nombre": "Proxy",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.pacprocessor": {
+   "nombre": "Proxy automático",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.cameraextensions": {
+   "nombre": "Extensiones de cámara",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.settings.intelligence": {
+   "nombre": "Búsqueda en ajustes",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.soundpicker": {
+   "nombre": "Selector de tonos",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.remoteprovisioner": {
+   "nombre": "Certificados del dispositivo",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.carrierdefaultapp": {
+   "nombre": "App de la compañía",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.imsserviceentitlement": {
+   "nombre": "Habilitación de VoLTE/WiFi",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.managedprovisioning": {
+   "nombre": "Perfil de trabajo",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.hotspot2.osulogin": {
+   "nombre": "Inicio de sesión WiFi automático",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.providers.downloads.ui": {
+   "nombre": "Descargas",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.wifi.dialog": {
+   "nombre": "Diálogos de WiFi",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.android.wifi.resources": {
+   "nombre": "Recursos de WiFi",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "android": {
+   "nombre": "Sistema Android",
+   "desc": "Componente necesario para que el celular funcione bien. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  "com.facebook.katana": {
+   "nombre": "Facebook",
+   "desc": "Red social. Es de las apps que más memoria y batería consumen en segundo plano.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.facebook.orca": {
+   "nombre": "Messenger",
+   "desc": "Mensajería de Facebook. Consume bastante memoria en segundo plano.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.facebook.lite": {
+   "nombre": "Facebook Lite",
+   "desc": "Versión liviana de Facebook, pensada para celulares con poca memoria.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.facebook.pages.app": {
+   "nombre": "Meta Business Suite",
+   "desc": "Administración de páginas y cuentas comerciales de Facebook e Instagram.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.instagram.android": {
+   "nombre": "Instagram",
+   "desc": "Red social. Es de las apps que más memoria usan en segundo plano.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.instagram.barcelona": {
+   "nombre": "Threads",
+   "desc": "Red social de Meta asociada a Instagram.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.whatsapp": {
+   "nombre": "WhatsApp",
+   "desc": "Mensajería.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.whatsapp.w4b": {
+   "nombre": "WhatsApp Business",
+   "desc": "Mensajería para negocios.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.zhiliaoapp.musically": {
+   "nombre": "TikTok",
+   "desc": "Videos cortos.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.ss.android.tt.creator": {
+   "nombre": "TikTok Studio",
+   "desc": "Herramientas para creadores de TikTok.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "org.telegram.messenger": {
+   "nombre": "Telegram",
+   "desc": "Mensajería.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.discord": {
+   "nombre": "Discord",
+   "desc": "Chat de voz y texto.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "tv.twitch.android.app": {
+   "nombre": "Twitch",
+   "desc": "Transmisiones en vivo.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.google.android.apps.youtube.creator": {
+   "nombre": "YouTube Studio",
+   "desc": "Herramientas para creadores de YouTube.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.mercadopago.wallet": {
+   "nombre": "Mercado Pago",
+   "desc": "Billetera virtual. Mantiene procesos en segundo plano.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.mercadolibre": {
+   "nombre": "Mercado Libre",
+   "desc": "Compras online.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.playdigital.modo": {
+   "nombre": "MODO",
+   "desc": "Billetera virtual de los bancos.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "ar.com.bancar.uala": {
+   "nombre": "Ualá",
+   "desc": "Billetera y cuenta virtual.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.brubank": {
+   "nombre": "Brubank",
+   "desc": "Banco digital.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.tarjetanaranja.ncuenta": {
+   "nombre": "Naranja X",
+   "desc": "Billetera y tarjeta Naranja.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.paypal.android.p2pmobile": {
+   "nombre": "PayPal",
+   "desc": "Pagos online.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.payoneer.android": {
+   "nombre": "Payoneer",
+   "desc": "Cobros internacionales.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.microsoft.appmanager": {
+   "nombre": "Enlace a Windows",
+   "desc": "Conecta el celular con la PC (Phone Link). Corre en segundo plano todo el tiempo.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.microsoft.office.outlook": {
+   "nombre": "Outlook",
+   "desc": "Correo de Microsoft.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.microsoft.office.word": {
+   "nombre": "Word",
+   "desc": "Documentos de Microsoft.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.microsoft.office.excel": {
+   "nombre": "Excel",
+   "desc": "Planillas de Microsoft.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.microsoft.skydrive": {
+   "nombre": "OneDrive",
+   "desc": "Archivos en la nube de Microsoft.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.openai.chatgpt": {
+   "nombre": "ChatGPT",
+   "desc": "Asistente de inteligencia artificial.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.google.android.apps.bard": {
+   "nombre": "Gemini",
+   "desc": "Asistente de inteligencia artificial de Google.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "ai.x.grok": {
+   "nombre": "Grok",
+   "desc": "Asistente de inteligencia artificial.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.life360.android.safetymapd": {
+   "nombre": "Life360",
+   "desc": "Ubicación familiar. Usa el GPS todo el tiempo en segundo plano.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.ubercab": {
+   "nombre": "Uber",
+   "desc": "Viajes.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.ubercab.eats": {
+   "nombre": "Uber Eats",
+   "desc": "Delivery de comida.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.ubercab.driver": {
+   "nombre": "Uber Driver",
+   "desc": "App para conductores de Uber.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.didiglobal.passenger": {
+   "nombre": "DiDi",
+   "desc": "Viajes.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.cabify.rider": {
+   "nombre": "Cabify",
+   "desc": "Viajes.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.pedidosya": {
+   "nombre": "PedidosYa",
+   "desc": "Delivery.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.grability.rappi": {
+   "nombre": "Rappi",
+   "desc": "Delivery.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.waze": {
+   "nombre": "Waze",
+   "desc": "Navegación.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.duolingo": {
+   "nombre": "Duolingo",
+   "desc": "Aprendizaje de idiomas.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.adobe.reader": {
+   "nombre": "Adobe Acrobat",
+   "desc": "Lector de PDF.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.intsig.camscanner": {
+   "nombre": "CamScanner",
+   "desc": "Escáner de documentos con la cámara.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.rarlab.rar": {
+   "nombre": "RAR",
+   "desc": "Compresor de archivos.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "org.zwanoo.android.speedtest": {
+   "nombre": "Speedtest",
+   "desc": "Prueba de velocidad de internet.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.mobile.legends": {
+   "nombre": "Mobile Legends",
+   "desc": "Juego.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.chess": {
+   "nombre": "Chess.com",
+   "desc": "Ajedrez online.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  },
+  "com.alibaba.intl.android.apps.poseidon": {
+   "nombre": "Alibaba",
+   "desc": "Compras mayoristas internacionales.",
+   "riesgo": "usuario",
+   "fab": "Apps populares"
+  }
+ },
+ "prefijos": [
+  {
+   "prefijo": "com.mediatek.op",
+   "nombre": "Configuración de compañía extranjera",
+   "desc": "Ajustes de compañías telefónicas de otros países. Solo se activan con un chip de esa empresa, así que no consumen recursos. Quitarlos no mejora el rendimiento.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  {
+   "prefijo": "com.yft.theme.",
+   "nombre": "Tema de íconos",
+   "desc": "Tema de íconos de Doogee. Se pueden quitar los que no uses, pero nunca el tema que tenés activo.",
+   "riesgo": "opcional",
+   "fab": "Doogee"
+  },
+  {
+   "prefijo": "com.android.internal.",
+   "nombre": "Ajuste de pantalla del sistema",
+   "desc": "Ajuste visual interno (forma de la pantalla, barra de navegación). No ocupa recursos. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  {
+   "prefijo": "com.android.providers.",
+   "nombre": "Proveedor de datos del sistema",
+   "desc": "Guarda datos del sistema (contactos, calendario, mensajes, ajustes). No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  {
+   "prefijo": "com.android.networkstack",
+   "nombre": "Conexión de red",
+   "desc": "Parte de la conexión a internet. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  {
+   "prefijo": "com.android.wifi.",
+   "nombre": "WiFi",
+   "desc": "Parte del WiFi. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  {
+   "prefijo": "com.android.cts.",
+   "nombre": "Compatibilidad del sistema",
+   "desc": "Componente de pruebas de compatibilidad de Android. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Android"
+  },
+  {
+   "prefijo": "com.google.android.overlay.",
+   "nombre": "Ajuste de Google",
+   "desc": "Ajuste interno de configuración. No ocupa recursos. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  {
+   "prefijo": "com.google.android.networkstack",
+   "nombre": "Conexión de red",
+   "desc": "Parte de la conexión a internet. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  {
+   "prefijo": "com.google.android.cellbroadcast",
+   "nombre": "Alertas de emergencia",
+   "desc": "Alertas oficiales de emergencia. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "Google"
+  },
+  {
+   "prefijo": "com.mediatek.ims",
+   "nombre": "Llamadas por 4G",
+   "desc": "Llamadas por 4G/WiFi (VoLTE). No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "MediaTek"
+  },
+  {
+   "prefijo": "com.mediatek.location",
+   "nombre": "Ubicación MediaTek",
+   "desc": "Parte del GPS. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "MediaTek"
+  },
+  {
+   "prefijo": "com.mediatek.gnss",
+   "nombre": "GPS MediaTek",
+   "desc": "Parte del GPS. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "MediaTek"
+  },
+  {
+   "prefijo": "com.mediatek.entitlement",
+   "nombre": "Habilitación de servicios de la compañía",
+   "desc": "Habilita VoLTE y llamadas por WiFi. No quitar.",
+   "riesgo": "no_tocar",
+   "fab": "MediaTek"
+  },
+  {
+   "prefijo": "com.mediatek.",
+   "nombre": "Componente MediaTek",
+   "desc": "Componente del procesador MediaTek. Si no sabés qué hace, mejor no quitarlo.",
+   "riesgo": "cuidado",
+   "fab": "MediaTek"
+  },
+  {
+   "prefijo": "com.android.",
+   "nombre": "Componente de Android",
+   "desc": "Componente del sistema Android. Si no sabés qué hace, mejor no quitarlo.",
+   "riesgo": "cuidado",
+   "fab": "Android"
+  },
+  {
+   "prefijo": "com.google.android.",
+   "nombre": "Componente de Google",
+   "desc": "Componente de Google. Si no sabés qué hace, mejor no quitarlo.",
+   "riesgo": "cuidado",
+   "fab": "Google"
+  }
+ ]
+}
